@@ -8,4 +8,4 @@ sudo apt update
 sudo apt install aria2 git-lfs
 
 # 3. download from huggingface
-HF_ENDPOINT=https://hf-mirror.com  ./hfd.sh meta-llama/Llama-3.2-3B --hf_username wujxy --hf_token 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  # hf_token by application on hf-mirror.com for specific model
+HF_ENDPOINT=https://hf-mirror.com  ./hfd.sh meta-llama/Llama-3.2-3B --hf_username wujxy --hf_token xxx  # hf_token by application on hf-mirror.com for specific model
