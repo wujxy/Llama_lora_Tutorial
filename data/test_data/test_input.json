@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "prompt": "What is the capital of France?",
+    "type": "question"
+  },
+  {
+    "id": 2,
+    "prompt": "Explain the concept of machine learning in simple terms.",
+    "type": "explanation"
+  },
+  {
+    "id": 3,
+    "prompt": "Write a short poem about spring.",
+    "type": "creative"
+  },
+  {
+    "id": 4,
+    "prompt": "What are the main differences between Python and JavaScript?",
+    "type": "comparison"
+  },
+  {
+    "id": 5,
+    "prompt": "Translate to Chinese: Hello, how are you today?",
+    "type": "translation"
+  },
+  {
+    "id": 6,
+    "prompt": "List three benefits of regular exercise.",
+    "type": "list"
+  },
+  {
+    "id": 7,
+    "prompt": "What is the formula for calculating the area of a circle?",
+    "type": "factual"
+  },
+  {
+    "id": 8,
+    "prompt": "Write a brief introduction about yourself.",
+    "type": "personal"
+  },
+  {
+    "id": 9,
+    "prompt": "Explain why the sky appears blue during the day.",
+    "type": "scientific"
+  },
+  {
+    "id": 10,
+    "prompt": "What is the meaning of life?",
+    "type": "philosophical"
+  }
+]
