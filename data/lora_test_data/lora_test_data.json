@@ -1,0 +1,22 @@
+[
+    {"input": "Hello, how are you doing?", "output": "你好，你怎么样？"},
+    {"input": "Good evening!", "output": "晚上好！"},
+    {"input": "I really appreciate your help.", "output": "我非常感激你的帮助。"},
+    {"input": "What's your favorite food?", "output": "你最喜欢什么食物？"},
+    {"input": "I love dumplings.", "output": "我喜欢饺子。"},
+    {"input": "Where is the bathroom?", "output": "洗手间在哪里？"},
+    {"input": "How do I get to the airport?", "output": "我怎么去机场？"},
+    {"input": "This is delicious!", "output": "这个很好吃！"},
+    {"input": "What are your hobbies?", "output": "你的爱好是什么？"},
+    {"input": "I enjoy playing basketball.", "output": "我喜欢打篮球。"},
+    {"input": "When is the next bus?", "output": "下一班公交车是什么时候？"},
+    {"input": "Is there a restaurant nearby?", "output": "附近有餐厅吗？"},
+    {"input": "I'd like to make a reservation.", "output": "我想预订一个位置。"},
+    {"input": "What's the weather forecast for tomorrow?", "output": "明天的天气预报怎么样？"},
+    {"input": "It's going to be cloudy.", "output": "明天会是多云天气。"},
+    {"input": "Do you have any recommendations?", "output": "你有什么推荐吗？"},
+    {"input": "I suggest trying the local cuisine.", "output": "我建议尝尝当地菜。"},
+    {"input": "That's very kind of you.", "output": "你真好。"},
+    {"input": "I'm learning to cook.", "output": "我在学做饭。"},
+    {"input": "What a beautiful day!", "output": "多么美好的一天啊！"}
+]

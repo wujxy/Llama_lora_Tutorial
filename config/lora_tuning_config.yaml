@@ -1,0 +1,52 @@
+# LoRA Tuning Configuration
+# Configuration file for LoRA fine-tuning of Llama models
+
+# Model paths
+model_name_or_path: "huggingface_model/Llama-3.2-3B"  # Path to base model
+data_path: "data/lora_tuning_data/lora_tuning_data.json"  # Path to training data
+output_dir: "output/lora_tuning_output"  # Where to save LoRA adapters
+
+# LoRA specific parameters
+lora:
+  r: 16  # Rank of the low-rank matrices
+  lora_alpha: 32  # LoRA scaling factor
+  target_modules: ["q_proj", "v_proj"]  # Target modules for LoRA
+  lora_dropout: 0.05  # Dropout probability for LoRA layers
+  bias: "none"  # Bias type for LoRA: none, all, lora_only
+  task_type: "CAUSAL_LM"  # Task type
+
+# Training parameters
+training:
+  num_train_epochs: 3  # Number of training epochs
+  per_device_train_batch_size: 4  # Batch size per device
+  per_device_eval_batch_size: 4  # Eval batch size per device
+  gradient_accumulation_steps: 1  # Gradient accumulation steps
+  learning_rate: 2.0e-4  # Learning rate
+  weight_decay: 0.01  # Weight decay
+  warmup_steps: 100  # Warmup steps
+  logging_steps: 10  # Log every N steps
+  save_steps: 500  # Save checkpoint every N steps
+  save_total_limit: 3  # Maximum number of checkpoints to keep
+  max_steps: -1  # Maximum training steps (-1 = use epochs)
+  bf16: true  # Use bfloat16 mixed precision training
+  fp16: false  # Use float16 mixed precision training
+  gradient_checkpointing: false  # Use gradient checkpointing
+  optim: "adamw_torch"  # Optimizer
+  lr_scheduler_type: "cosine"  # Learning rate scheduler
+
+# Data processing
+data:
+  max_length: 256  # Maximum sequence length
+  preprocessing_num_workers: 4  # Number of workers for data preprocessing
+  train_split: "train"  # Dataset split to use
+
+# Hub parameters (optional)
+hub:
+  push_to_hub: false  # Whether to push to HuggingFace Hub
+  hub_model_id: null  # Hub model ID
+  hub_token: null  # Hub token
+
+# Other parameters
+seed: 42  # Random seed
+torch_dtype: "bfloat16"  # Torch dtype for model loading
+device_map: "auto"  # Device mapping strategy
